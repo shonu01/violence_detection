@@ -37,7 +37,7 @@ Data Handling and Visualization: NumPy, Pillow, Matplotlib, Pandas
 Installation
 
 Clone this repository:
-git clone https://github.com/your-username/violence-detection.git
+git clone https://github.com/shonu01/violence_detection.git
 cd violence-detection
 
 Create and activate a virtual environment:
